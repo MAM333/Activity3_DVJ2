@@ -5864,3 +5864,571 @@ Otherwise assets can be missing from cooked builds. Continue with rename?
 [2026.12.16-10.52.59:881][699]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
 [2026.12.16-10.52.59:917][700]LogPlayLevel: Display: Destroying online subsystem :Context_79
 [2026.12.16-10.54.17:705][941]LogDerivedDataCache: C:/Users/peque/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.16-10.57.50:956][179]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3914.714355
+[2026.12.16-10.57.51:958][182]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-10.57.51:958][182]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3915.382080, Update Interval: 314.830170
+[2026.12.16-11.03.57:077][277]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4280.841309
+[2026.12.16-11.03.58:078][280]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.03.58:078][280]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4281.508301, Update Interval: 339.513550
+[2026.12.16-11.10.08:841][980]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4652.601562
+[2026.12.16-11.10.09:852][983]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.10.09:853][983]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4653.278320, Update Interval: 309.120758
+[2026.12.16-11.16.00:960][ 36]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5004.717285
+[2026.12.16-11.16.01:961][ 39]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.16.01:961][ 39]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5005.383301, Update Interval: 352.355103
+[2026.12.16-11.22.38:064][227]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5401.821289
+[2026.12.16-11.22.39:064][230]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.22.39:064][230]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5402.488770, Update Interval: 318.871429
+[2026.12.16-11.28.56:516][363]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5780.278809
+[2026.12.16-11.28.57:514][365]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.28.57:514][365]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5780.944824, Update Interval: 352.723175
+[2026.12.16-11.35.29:616][541]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6173.380371
+[2026.12.16-11.35.30:618][544]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.35.30:618][545]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6174.048340, Update Interval: 359.282196
+[2026.12.16-11.42.11:751][747]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6575.516113
+[2026.12.16-11.42.12:751][750]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.42.12:752][751]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6576.183105, Update Interval: 302.611176
+[2026.12.16-11.48.13:245][213]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6937.006348
+[2026.12.16-11.48.14:245][216]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.48.14:245][216]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6937.672363, Update Interval: 315.227509
+[2026.12.16-11.50.04:554][966]LogUObjectHash: Compacting FUObjectHashTables data took   4.77ms
+[2026.12.16-11.50.04:559][966]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Activity3/Maps/MainMenu' took 0.105
+[2026.12.16-11.50.04:560][966]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Blueprints/BP_EnemySpawner] ([2] browsable assets)...
+[2026.12.16-11.50.04:560][966]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Blueprints/BP_EnemySpawner]
+[2026.12.16-11.50.04:583][966]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Activity3/Blueprints/BP_EnemySpawner_Auto2
+[2026.12.16-11.50.04:584][966]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/BP_EnemySpawner_Auto20697A74149C0EA74D5698CA31A69812A.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/Autosaves/Game/Activity3/Blueprints/BP_EnemySpawner_Auto2.uasset'
+[2026.12.16-11.50.04:586][966]LogFileHelpers: Auto-saving content packages took 0.027
+[2026.12.16-11.54.07:773][696]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7291.533691
+[2026.12.16-11.54.08:774][699]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.54.08:774][699]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7292.200195, Update Interval: 308.333374
+[2026.12.16-11.54.17:706][726]LogDerivedDataCache: C:/Users/peque/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.16-12.00.05:539][769]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7649.297852
+[2026.12.16-12.00.06:538][772]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.00.06:538][772]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7649.963867, Update Interval: 325.097198
+[2026.12.16-12.06.14:634][876]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 8018.399902
+[2026.12.16-12.06.15:634][879]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.06.15:634][879]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8019.066406, Update Interval: 309.935608
+[2026.12.16-12.12.01:373][916]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 8365.153320
+[2026.12.16-12.12.02:374][919]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.12.02:374][919]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8365.821289, Update Interval: 340.659821
+[2026.12.16-12.18.04:791][252]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.12.16-12.18.04:803][252]LogContentBrowser: Creating deferred item: NewFolder
+[2026.12.16-12.18.04:818][253]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.12.16-12.18.05:655][304]LogContentBrowser: Attempting asset rename: NewFolder -> Audio
+[2026.12.16-12.18.05:658][304]LogContentBrowser: End creating deferred item NewFolder
+[2026.12.16-12.18.08:511][457]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.12.16-12.18.08:523][457]LogContentBrowser: Creating deferred item: NewFolder
+[2026.12.16-12.18.08:556][459]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.12.16-12.18.11:861][658]LogContentBrowser: Attempting asset rename: NewFolder -> SFX
+[2026.12.16-12.18.11:862][658]LogContentBrowser: End creating deferred item NewFolder
+[2026.12.16-12.18.13:932][775]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.12.16-12.18.13:953][775]LogContentBrowser: Creating deferred item: NewFolder
+[2026.12.16-12.18.13:968][776]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.12.16-12.18.15:582][873]LogContentBrowser: Attempting asset rename: NewFolder -> Music
+[2026.12.16-12.18.15:582][873]LogContentBrowser: End creating deferred item NewFolder
+[2026.12.16-12.18.20:978][984]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 8744.708984
+[2026.12.16-12.18.21:663][987]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.18.21:663][987]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8745.376953, Update Interval: 335.137177
+[2026.12.16-12.18.21:789][994]LogStreaming: Display: FlushAsyncLoading(1052): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-12.18.21:887][994]LogFactory: FactoryCreateFile: SoundWave with SoundFactory (0 0 C:\Users\peque\Downloads\ElevatorMusic.mp3)
+[2026.12.16-12.18.22:208][994]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave ElevatorMusic...
+[2026.12.16-12.18.23:144][994]LogAudioDerivedData: Display: ElevatorMusic compressed to 17.25% (from 32 668KB to 5635KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.23:176][994]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/Music/ElevatorMusic.ElevatorMusic: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=24, Chunk0=28 bytes, Chunk1=259675 bytes, ChunkN=260491)
+[2026.12.16-12.18.23:205][994]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave ElevatorMusic...
+[2026.12.16-12.18.24:180][998]LogAudioDerivedData: Display: ElevatorMusic compressed to 17.25% (from 32 668KB to 5635KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.24:189][998]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/Music/ElevatorMusic.ElevatorMusic: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=24, Chunk0=28 bytes, Chunk1=259675 bytes, ChunkN=260491)
+[2026.12.16-12.18.36:173][372]LogFactory: FactoryCreateFile: SoundWave with SoundFactory (0 0 C:\Users\peque\Downloads\LevelUp.mp3)
+[2026.12.16-12.18.36:177][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave LevelUp...
+[2026.12.16-12.18.36:181][372]LogAudioDerivedData: Display: LevelUp compressed to 4.94% (from 90KB to 4KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:181][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/LevelUp.LevelUp: Duration=0.00 secs, Channels=1), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=4543 bytes, ChunkN=0)
+[2026.12.16-12.18.36:182][372]LogFactory: FactoryCreateFile: SoundWave with SoundFactory (0 0 C:\Users\peque\Downloads\Win.mp3)
+[2026.12.16-12.18.36:183][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave LevelUp...
+[2026.12.16-12.18.36:186][372]LogAudioDerivedData: Display: LevelUp compressed to 4.94% (from 90KB to 4KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:186][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/LevelUp.LevelUp: Duration=0.00 secs, Channels=1), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=4543 bytes, ChunkN=0)
+[2026.12.16-12.18.36:200][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave Win...
+[2026.12.16-12.18.36:243][372]LogAudioDerivedData: Display: Win compressed to 9.08% (from 1575KB to 143KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:243][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/Win.Win: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=146423 bytes, ChunkN=0)
+[2026.12.16-12.18.36:246][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave Win...
+[2026.12.16-12.18.36:247][372]LogFactory: FactoryCreateFile: SoundWave with SoundFactory (0 0 C:\Users\peque\Downloads\DamagePlayer.mp3)
+[2026.12.16-12.18.36:252][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave DamagePlayer...
+[2026.12.16-12.18.36:259][372]LogAudioDerivedData: Display: DamagePlayer compressed to 17.90% (from 72KB to 12KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:259][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/DamagePlayer.DamagePlayer: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=13191 bytes, ChunkN=0)
+[2026.12.16-12.18.36:260][372]LogFactory: FactoryCreateFile: SoundWave with SoundFactory (0 0 C:\Users\peque\Downloads\Disparos.wav)
+[2026.12.16-12.18.36:260][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave DamagePlayer...
+[2026.12.16-12.18.36:261][372]Imported audio has DC offsets larger than 100 at the start of 2 channels - may pop and not loop well: 'Disparos'
+[2026.12.16-12.18.36:263][372]LogAudioDerivedData: Display: DamagePlayer compressed to 17.90% (from 72KB to 12KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:263][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/DamagePlayer.DamagePlayer: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=13191 bytes, ChunkN=0)
+[2026.12.16-12.18.36:263][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave Disparos...
+[2026.12.16-12.18.36:265][372]LogAudioDerivedData: Display: Disparos compressed to 9.75% (from 16KB to 1KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:266][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/Disparos.Disparos: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=1585 bytes, ChunkN=0)
+[2026.12.16-12.18.36:267][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave Disparos...
+[2026.12.16-12.18.36:267][372]LogFactory: FactoryCreateFile: SoundWave with SoundFactory (0 0 C:\Users\peque\Downloads\GameOver.mp3)
+[2026.12.16-12.18.36:268][372]LogAudioDerivedData: Display: Disparos compressed to 9.75% (from 16KB to 1KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:268][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/Disparos.Disparos: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=1585 bytes, ChunkN=0)
+[2026.12.16-12.18.36:271][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave GameOver...
+[2026.12.16-12.18.36:279][372]LogAudioDerivedData: Display: GameOver compressed to 15.73% (from 324KB to 50KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:283][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/GameOver.GameOver: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=52183 bytes, ChunkN=0)
+[2026.12.16-12.18.36:283][372]LogAudioDerivedData: Display: Building compressed audio format BINKA hash BINKA_SCVER_5028_R4DV_false_SR0_48000.000000_SR1_32000.000000_SR2_24000.000000_SR3_12000.000000_SR4_8000.000000_QMOD_1.000000_CQLT_-1_ASTH_0.000000_INLC_false_LCK1_0.000000_CSZE_65536_LCF_false_ZCS_256_MCSO_0_END wave GameOver...
+[2026.12.16-12.18.36:289][372]LogAudioDerivedData: Display: Win compressed to 9.08% (from 1575KB to 143KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:289][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/Win.Win: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=146423 bytes, ChunkN=0)
+[2026.12.16-12.18.36:293][372]LogAudioDerivedData: Display: GameOver compressed to 15.73% (from 324KB to 50KB) with BINKA at Quality 80 with Quality Modifier 1.00
+[2026.12.16-12.18.36:294][372]LogAudio: Display: Chunk stats for (SoundWave /Game/Activity3/Audio/SFX/GameOver.GameOver: Duration=0.00 secs, Channels=2), Settings(FirstChunkSize=4294967295 frames, InlineFirst=false, MaxChunkSize=262144), Chunks=2, Chunk0=28 bytes, Chunk1=52183 bytes, ChunkN=0)
+[2026.12.16-12.19.24:935][100]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.19.24:997][100]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Player/BP_CustomTopDownCharacter] ([2] browsable assets)...
+[2026.12.16-12.19.25:189][100]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Activity3/Player/BP_CustomTopDownCharacter.BP_CustomTopDownCharacter]
+[2026.12.16-12.19.25:189][100]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Player/BP_CustomTopDownCharacter]
+[2026.12.16-12.19.25:227][100]LogSavePackage: Moving output files for package: /Game/Activity3/Player/BP_CustomTopDownCharacter
+[2026.12.16-12.19.25:228][100]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/BP_CustomTopDownCharacter1CB83325487FAB8472F115B9A208FC8B.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Player/BP_CustomTopDownCharacter.uasset'
+[2026.12.16-12.19.25:239][100]LogFileHelpers: InternalPromptForCheckoutAndSave took 303.173 ms (total: 6.12 sec)
+[2026.12.16-12.19.25:316][100]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-12.19.25:316][100]LogContentValidation: Enabled validators:
+[2026.12.16-12.19.25:316][100]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.19.25:316][100]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.19.25:316][100]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.19.25:316][100]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.19.25:316][100]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.19.25:316][100]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.19.25:317][100]AssetCheck: /Game/Activity3/Player/BP_CustomTopDownCharacter Validating asset
+[2026.12.16-12.19.27:441][207]LogUObjectHash: Compacting FUObjectHashTables data took   2.28ms
+[2026.12.16-12.19.49:926][445]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.19.49:986][445]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Player/BP_CustomTopDownCharacter] ([2] browsable assets)...
+[2026.12.16-12.19.50:059][445]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Activity3/Player/BP_CustomTopDownCharacter.BP_CustomTopDownCharacter]
+[2026.12.16-12.19.50:059][445]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Player/BP_CustomTopDownCharacter]
+[2026.12.16-12.19.50:084][445]LogSavePackage: Moving output files for package: /Game/Activity3/Player/BP_CustomTopDownCharacter
+[2026.12.16-12.19.50:085][445]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/BP_CustomTopDownCharacter3E51BB854153925625971E8D890B7696.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Player/BP_CustomTopDownCharacter.uasset'
+[2026.12.16-12.19.50:094][445]LogFileHelpers: InternalPromptForCheckoutAndSave took 168.605 ms (total: 6.28 sec)
+[2026.12.16-12.19.50:157][445]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-12.19.50:157][445]LogContentValidation: Enabled validators:
+[2026.12.16-12.19.50:157][445]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.19.50:157][445]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.19.50:157][445]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.19.50:157][445]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.19.50:157][445]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.19.50:157][445]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.19.50:158][445]AssetCheck: /Game/Activity3/Player/BP_CustomTopDownCharacter Validating asset
+[2026.12.16-12.19.53:003][609]LogUObjectHash: Compacting FUObjectHashTables data took   1.76ms
+[2026.12.16-12.20.13:851][796]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.20.13:921][796]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Player/BP_CustomTopDownCharacter] ([2] browsable assets)...
+[2026.12.16-12.20.13:991][796]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Activity3/Player/BP_CustomTopDownCharacter.BP_CustomTopDownCharacter]
+[2026.12.16-12.20.13:992][796]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Player/BP_CustomTopDownCharacter]
+[2026.12.16-12.20.14:019][796]LogSavePackage: Moving output files for package: /Game/Activity3/Player/BP_CustomTopDownCharacter
+[2026.12.16-12.20.14:019][796]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/BP_CustomTopDownCharacter3E775A064B63762C7DC14CA182EDA09A.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Player/BP_CustomTopDownCharacter.uasset'
+[2026.12.16-12.20.14:033][796]LogFileHelpers: InternalPromptForCheckoutAndSave took 181.827 ms (total: 6.47 sec)
+[2026.12.16-12.20.14:106][796]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-12.20.14:106][796]LogContentValidation: Enabled validators:
+[2026.12.16-12.20.14:107][796]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.20.14:107][796]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.20.14:107][796]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.20.14:107][796]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.20.14:107][796]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.20.14:107][796]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.20.14:107][796]AssetCheck: /Game/Activity3/Player/BP_CustomTopDownCharacter Validating asset
+[2026.12.16-12.20.38:555][219]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.20.38:618][219]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Player/BP_CustomTopDownCharacter] ([2] browsable assets)...
+[2026.12.16-12.20.38:689][219]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Activity3/Player/BP_CustomTopDownCharacter.BP_CustomTopDownCharacter]
+[2026.12.16-12.20.38:689][219]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Player/BP_CustomTopDownCharacter]
+[2026.12.16-12.20.38:715][219]LogSavePackage: Moving output files for package: /Game/Activity3/Player/BP_CustomTopDownCharacter
+[2026.12.16-12.20.38:716][219]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/BP_CustomTopDownCharacter02ADEA064C9814CC5C631E90C1B1E1A2.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Player/BP_CustomTopDownCharacter.uasset'
+[2026.12.16-12.20.38:726][219]LogFileHelpers: InternalPromptForCheckoutAndSave took 170.668 ms (total: 6.64 sec)
+[2026.12.16-12.20.38:799][219]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-12.20.38:799][219]LogContentValidation: Enabled validators:
+[2026.12.16-12.20.38:799][219]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.20.38:799][219]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.20.38:799][219]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.20.38:799][219]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.20.38:799][219]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.20.38:799][219]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.20.38:799][219]AssetCheck: /Game/Activity3/Player/BP_CustomTopDownCharacter Validating asset
+[2026.12.16-12.20.39:009][226]LogUObjectHash: Compacting FUObjectHashTables data took   1.42ms
+[2026.12.16-12.20.39:422][232]LogUObjectHash: Compacting FUObjectHashTables data took   1.73ms
+[2026.12.16-12.20.51:030][882]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.20.51:089][882]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Blueprints/BP_EnemySpawner] ([2] browsable assets)...
+[2026.12.16-12.20.51:089][882]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Blueprints/BP_EnemySpawner]
+[2026.12.16-12.20.51:109][882]LogSavePackage: Moving output files for package: /Game/Activity3/Blueprints/BP_EnemySpawner
+[2026.12.16-12.20.51:110][882]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/BP_EnemySpawner8CE5FEF842F6931D691D37B0094DFB79.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Blueprints/BP_EnemySpawner.uasset'
+[2026.12.16-12.20.51:121][882]LogFileHelpers: InternalPromptForCheckoutAndSave took 91.352 ms (total: 6.73 sec)
+[2026.12.16-12.20.51:200][882]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-12.20.51:200][882]LogContentValidation: Enabled validators:
+[2026.12.16-12.20.51:200][882]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.20.51:200][882]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.20.51:200][882]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.20.51:200][882]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.20.51:200][882]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.20.51:200][882]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.20.51:200][882]AssetCheck: /Game/Activity3/Blueprints/BP_EnemySpawner Validating asset
+[2026.12.16-12.20.51:937][926]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.16-12.20.51:956][926]LogPlayLevel: [PlayLevel] Compiling BP_EnemySpawner before play...
+[2026.12.16-12.20.52:087][926]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2026.12.16-12.20.52:090][926]LogPlayLevel: PlayLevel: Blueprint regeneration took 136 ms (1 blueprints)
+[2026.12.16-12.20.52:096][926]LogPlayLevel: Creating play world package: /Game/Activity3/Maps/UEDPIE_0_MainMenu
+[2026.12.16-12.20.52:106][926]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009882s)
+[2026.12.16-12.20.52:106][926]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Activity3/Maps/MainMenu.MainMenu to /Game/Activity3/Maps/UEDPIE_0_MainMenu.MainMenu (0.010122s)
+[2026.12.16-12.20.52:126][926]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2026.12.16-12.20.52:130][926]LogChaosDD: Creating Chaos Debug Draw Scene for world MainMenu
+[2026.12.16-12.20.52:176][926]LogPlayLevel: PIE: World Init took: (0.046668s)
+[2026.12.16-12.20.52:177][926]LogAudio: Display: Creating Audio Device:                 Id: 37, Scope: Unique, Realtime: True
+[2026.12.16-12.20.52:177][926]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.16-12.20.52:177][926]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.16-12.20.52:177][926]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.16-12.20.52:178][926]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.16-12.20.52:178][926]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.16-12.20.52:178][926]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.16-12.20.52:178][926]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.16-12.20.52:178][926]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.16-12.20.52:178][926]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.16-12.20.52:178][926]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.16-12.20.52:178][926]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.16-12.20.52:180][926]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.16-12.20.52:217][926]LogAudioMixer: Display: Using Audio Hardware Device Auriculares (USB PnP Audio Device)
+[2026.12.16-12.20.52:218][926]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.16-12.20.52:218][926]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.16-12.20.52:218][926]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.16-12.20.52:219][926]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=37
+[2026.12.16-12.20.52:219][926]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=37
+[2026.12.16-12.20.52:221][926]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=37
+[2026.12.16-12.20.52:221][926]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=37
+[2026.12.16-12.20.52:221][926]LogInit: FAudioDevice initialized with ID 37.
+[2026.12.16-12.20.52:221][926]LogAudio: Display: Audio Device (ID: 37) registered with world 'MainMenu'.
+[2026.12.16-12.20.52:221][926]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 37
+[2026.12.16-12.20.52:276][926]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-12.20.52:278][926]LogLoad: Game class is 'GameMode'
+[2026.12.16-12.20.52:282][926]LogWorld: Bringing World /Game/Activity3/Maps/UEDPIE_0_MainMenu.MainMenu up for play (max tick rate 60) at 2026.12.16-13.20.52
+[2026.12.16-12.20.52:282][926]LogWorld: Bringing up level for play took: 0.003165
+[2026.12.16-12.20.52:295][926]LogOnline: OSS: Created online subsystem instance for: :Context_80
+[2026.12.16-12.20.52:300][926]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.16-12.20.52:307][926]LogGameMode: Display: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.16-12.20.52:307][926]LogGameState: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.16-12.20.52:307][926]LogGameMode: Display: Match State Changed from WaitingToStart to InProgress
+[2026.12.16-12.20.52:312][926]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.16-12.20.52:323][926]LogGameState: Match State Changed from WaitingToStart to InProgress
+[2026.12.16-12.20.52:329][926]PIE: Server logged in
+[2026.12.16-12.20.52:330][926]PIE: Play in editor total start time 0,382 seconds.
+[2026.12.16-12.20.53:484][975]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-12.20.53:484][975]LogWorld: BeginTearingDown for /Game/Activity3/Maps/UEDPIE_0_MainMenu
+[2026.12.16-12.20.53:487][975]LogSlate: Window 'Activity3_DVJ2 Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.16-12.20.53:494][975]LogWorld: UWorld::CleanupWorld for MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-12.20.53:496][975]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.20.53:506][975]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.16-12.20.53:510][975]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.20.53:529][975]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 37
+[2026.12.16-12.20.53:529][975]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=37
+[2026.12.16-12.20.53:531][975]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=37
+[2026.12.16-12.20.53:544][975]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2026.12.16-12.20.53:608][976]LogPlayLevel: Display: Destroying online subsystem :Context_80
+[2026.12.16-12.21.26:907][576]LogUObjectHash: Compacting FUObjectHashTables data took   1.11ms
+[2026.12.16-12.21.26:910][576]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Activity3/Maps/MainMenu' took 0.029
+[2026.12.16-12.21.26:911][576]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Audio/Music/ElevatorMusic] ([1] browsable assets)...
+[2026.12.16-12.21.26:948][576]OBJ SavePackage:     Rendered thumbnail for [SoundWave /Game/Activity3/Audio/Music/ElevatorMusic.ElevatorMusic]
+[2026.12.16-12.21.26:948][576]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/Music/ElevatorMusic]
+[2026.12.16-12.21.27:028][576]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Activity3/Audio/Music/ElevatorMusic_Auto3
+[2026.12.16-12.21.27:028][576]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/ElevatorMusic_Auto3E9EC1CDF47866F517D998C9F905E6CA5.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/Autosaves/Game/Activity3/Audio/Music/ElevatorMusic_Auto3.uasset'
+[2026.12.16-12.21.27:029][576]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Audio/SFX/LevelUp] ([1] browsable assets)...
+[2026.12.16-12.21.27:032][576]OBJ SavePackage:     Rendered thumbnail for [SoundWave /Game/Activity3/Audio/SFX/LevelUp.LevelUp]
+[2026.12.16-12.21.27:032][576]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/LevelUp]
+[2026.12.16-12.21.27:034][576]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Activity3/Audio/SFX/LevelUp_Auto3
+[2026.12.16-12.21.27:034][576]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/LevelUp_Auto32F7E26E846A5787426E1FF8CBF0EFDA0.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/Autosaves/Game/Activity3/Audio/SFX/LevelUp_Auto3.uasset'
+[2026.12.16-12.21.27:035][576]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Audio/SFX/Win] ([1] browsable assets)...
+[2026.12.16-12.21.27:041][576]OBJ SavePackage:     Rendered thumbnail for [SoundWave /Game/Activity3/Audio/SFX/Win.Win]
+[2026.12.16-12.21.27:041][576]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/Win]
+[2026.12.16-12.21.27:048][576]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Activity3/Audio/SFX/Win_Auto3
+[2026.12.16-12.21.27:048][576]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/Win_Auto3F5B3173F49C5685BAE98AFB0743310FA.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/Autosaves/Game/Activity3/Audio/SFX/Win_Auto3.uasset'
+[2026.12.16-12.21.27:049][576]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Audio/SFX/DamagePlayer] ([1] browsable assets)...
+[2026.12.16-12.21.27:052][576]OBJ SavePackage:     Rendered thumbnail for [SoundWave /Game/Activity3/Audio/SFX/DamagePlayer.DamagePlayer]
+[2026.12.16-12.21.27:052][576]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/DamagePlayer]
+[2026.12.16-12.21.27:054][576]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Activity3/Audio/SFX/DamagePlayer_Auto3
+[2026.12.16-12.21.27:054][576]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/DamagePlayer_Auto3EF2F87204B785AC83F0AABB899341602.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/Autosaves/Game/Activity3/Audio/SFX/DamagePlayer_Auto3.uasset'
+[2026.12.16-12.21.27:055][576]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Audio/SFX/Disparos] ([1] browsable assets)...
+[2026.12.16-12.21.27:058][576]OBJ SavePackage:     Rendered thumbnail for [SoundWave /Game/Activity3/Audio/SFX/Disparos.Disparos]
+[2026.12.16-12.21.27:058][576]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/Disparos]
+[2026.12.16-12.21.27:060][576]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Activity3/Audio/SFX/Disparos_Auto3
+[2026.12.16-12.21.27:060][576]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/Disparos_Auto313BA97C94823AC3423CBAC86215FF65D.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/Autosaves/Game/Activity3/Audio/SFX/Disparos_Auto3.uasset'
+[2026.12.16-12.21.27:061][576]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Activity3/Audio/SFX/GameOver] ([1] browsable assets)...
+[2026.12.16-12.21.27:063][576]OBJ SavePackage:     Rendered thumbnail for [SoundWave /Game/Activity3/Audio/SFX/GameOver.GameOver]
+[2026.12.16-12.21.27:063][576]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/GameOver]
+[2026.12.16-12.21.27:067][576]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Activity3/Audio/SFX/GameOver_Auto3
+[2026.12.16-12.21.27:067][576]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/GameOver_Auto354471DA94330348A40D9308BA6DCCF58.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/Autosaves/Game/Activity3/Audio/SFX/GameOver_Auto3.uasset'
+[2026.12.16-12.21.27:068][576]LogFileHelpers: Auto-saving content packages took 0.158
+[2026.12.16-12.22.05:125][505]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.22.05:192][505]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Audio/Music/ElevatorMusic] ([1] browsable assets)...
+[2026.12.16-12.22.05:192][505]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/Music/ElevatorMusic]
+[2026.12.16-12.22.05:257][505]LogSavePackage: Moving output files for package: /Game/Activity3/Audio/Music/ElevatorMusic
+[2026.12.16-12.22.05:257][505]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/ElevatorMusicF0D229CC40886567F9E24BB053D1241F.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Audio/Music/ElevatorMusic.uasset'
+[2026.12.16-12.22.05:272][505]LogFileHelpers: InternalPromptForCheckoutAndSave took 147.201 ms (total: 6.88 sec)
+[2026.12.16-12.22.05:342][505]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-12.22.05:343][505]LogContentValidation: Enabled validators:
+[2026.12.16-12.22.05:343][505]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.22.05:343][505]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.22.05:343][505]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.22.05:343][505]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.22.05:343][505]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.22.05:343][505]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.22.05:343][505]AssetCheck: /Game/Activity3/Audio/Music/ElevatorMusic Validating asset
+[2026.12.16-12.22.05:837][532]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.16-12.22.05:845][532]LogPlayLevel: [PlayLevel] Compiling BP_MainMenu before play...
+[2026.12.16-12.22.05:915][532]LogUObjectHash: Compacting FUObjectHashTables data took   1.21ms
+[2026.12.16-12.22.05:918][532]LogPlayLevel: PlayLevel: Blueprint regeneration took 73 ms (1 blueprints)
+[2026.12.16-12.22.05:918][532]LogPlayLevel: Creating play world package: /Game/Activity3/Maps/UEDPIE_0_MainMenu
+[2026.12.16-12.22.05:920][532]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001514s)
+[2026.12.16-12.22.05:920][532]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Activity3/Maps/MainMenu.MainMenu to /Game/Activity3/Maps/UEDPIE_0_MainMenu.MainMenu (0.001550s)
+[2026.12.16-12.22.05:938][532]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2026.12.16-12.22.05:939][532]LogChaosDD: Creating Chaos Debug Draw Scene for world MainMenu
+[2026.12.16-12.22.05:941][532]LogPlayLevel: PIE: World Init took: (0.001777s)
+[2026.12.16-12.22.05:942][532]LogAudio: Display: Creating Audio Device:                 Id: 38, Scope: Unique, Realtime: True
+[2026.12.16-12.22.05:942][532]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.16-12.22.05:942][532]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.16-12.22.05:942][532]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.16-12.22.05:942][532]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.16-12.22.05:942][532]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.16-12.22.05:942][532]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.16-12.22.05:942][532]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.16-12.22.05:942][532]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.16-12.22.05:942][532]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.16-12.22.05:942][532]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.16-12.22.05:942][532]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.16-12.22.05:944][532]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.16-12.22.05:979][532]LogAudioMixer: Display: Using Audio Hardware Device Auriculares (USB PnP Audio Device)
+[2026.12.16-12.22.05:979][532]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.16-12.22.05:979][532]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.16-12.22.05:979][532]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.16-12.22.05:980][532]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=38
+[2026.12.16-12.22.05:980][532]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=38
+[2026.12.16-12.22.05:982][532]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=38
+[2026.12.16-12.22.05:982][532]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=38
+[2026.12.16-12.22.05:982][532]LogInit: FAudioDevice initialized with ID 38.
+[2026.12.16-12.22.05:982][532]LogAudio: Display: Audio Device (ID: 38) registered with world 'MainMenu'.
+[2026.12.16-12.22.05:982][532]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 38
+[2026.12.16-12.22.06:036][532]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-12.22.06:036][532]LogLoad: Game class is 'GameMode'
+[2026.12.16-12.22.06:037][532]LogWorld: Bringing World /Game/Activity3/Maps/UEDPIE_0_MainMenu.MainMenu up for play (max tick rate 60) at 2026.12.16-13.22.06
+[2026.12.16-12.22.06:037][532]LogWorld: Bringing up level for play took: 0.000450
+[2026.12.16-12.22.06:040][532]LogOnline: OSS: Created online subsystem instance for: :Context_81
+[2026.12.16-12.22.06:040][532]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.16-12.22.06:041][532]LogGameMode: Display: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.16-12.22.06:041][532]LogGameState: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.16-12.22.06:041][532]LogGameMode: Display: Match State Changed from WaitingToStart to InProgress
+[2026.12.16-12.22.06:043][532]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.16-12.22.06:043][532]LogGameState: Match State Changed from WaitingToStart to InProgress
+[2026.12.16-12.22.06:058][532]PIE: Server logged in
+[2026.12.16-12.22.06:059][532]PIE: Play in editor total start time 0,214 seconds.
+[2026.12.16-12.22.08:384][657]LogGameMode: Display: Match State Changed from InProgress to LeavingMap
+[2026.12.16-12.22.08:386][657]LogGameState: Match State Changed from InProgress to LeavingMap
+[2026.12.16-12.22.08:387][657]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/Activity3/Maps/CustomTopDownMap"
+[2026.12.16-12.22.08:387][657]LogNet: Browse: /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.22.08:388][657]LogLoad: LoadMap: /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.22.08:388][657]LogWorld: BeginTearingDown for /Game/Activity3/Maps/UEDPIE_0_MainMenu
+[2026.12.16-12.22.08:390][657]LogWorld: UWorld::CleanupWorld for MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-12.22.08:390][657]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.22.08:440][657]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.16-12.22.08:443][657]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2026.12.16-12.22.08:449][657]LogStreaming: Display: FlushAsyncLoading(1056): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-12.22.08:516][657]LogAudio: Display: Audio Device (ID: 38) registered with world 'CustomTopDownMap'.
+[2026.12.16-12.22.08:516][657]LogChaosDD: Creating Chaos Debug Draw Scene for world CustomTopDownMap
+[2026.12.16-12.22.08:520][657]LogWorldPartition: ULevel::OnLevelLoaded(CustomTopDownMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.16-12.22.08:521][657]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.16-12.22.08:522][657]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 1, IsCooking = 0
+[2026.12.16-12.22.08:522][657]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.16-12.22.08:533][657]LogWorldPartition: Display: GenerateStreaming for 'CustomTopDownMap' started...
+[2026.12.16-12.22.08:548][657]LogStreaming: Display: FGlobalImportStore:AddPackageRef: Dropping stale reference to package /Game/Activity3/Maps/CustomTopDownMap (0x907CDDC3458A2FD3) that has been renamed to /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap (0xF281FD3E4BF0EE19)
+[2026.12.16-12.22.08:670][657]LogWorldPartition: Display: GenerateStreaming for 'CustomTopDownMap' took 136.717 ms (total: 268.075 ms)
+[2026.12.16-12.22.08:670][657]LogWorldPartition: Display: WorldPartition initialize took 150.533 ms (total: 725.800 ms)
+[2026.12.16-12.22.08:670][657]LogPlayLevel: PIE: World Init took: (0.154996s)
+[2026.12.16-12.22.08:672][657]LogLoad: Game class is 'BP_TopDownGameMode_C'
+[2026.12.16-12.22.08:689][657]LogWorld: Bringing World /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap up for play (max tick rate 60) at 2026.12.16-13.22.08
+[2026.12.16-12.22.08:691][657]LogWorld: Bringing up level for play took: 0.017881
+[2026.12.16-12.22.08:723][657]LogLoad: Took 0.336861 seconds to LoadMap(/Game/Activity3/Maps/CustomTopDownMap)
+[2026.12.16-12.22.08:724][657]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.12:160][328]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/Activity3/Maps/CustomTopDownMap"
+[2026.12.16-12.23.12:160][328]LogNet: Browse: /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.12:160][328]LogLoad: LoadMap: /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.12:160][328]LogWorld: BeginTearingDown for /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap
+[2026.12.16-12.23.12:163][328]LogWorld: UWorld::CleanupWorld for CustomTopDownMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-12.23.12:165][328]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.23.12:166][328]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap
+[2026.12.16-12.23.12:217][328]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.16-12.23.12:228][328]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2026.12.16-12.23.12:231][328]LogStreaming: Display: FlushAsyncLoading(1079): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-12.23.12:236][328]LogAudio: Display: Audio Device (ID: 38) registered with world 'CustomTopDownMap'.
+[2026.12.16-12.23.12:236][328]LogChaosDD: Creating Chaos Debug Draw Scene for world CustomTopDownMap
+[2026.12.16-12.23.12:237][328]LogWorldPartition: ULevel::OnLevelLoaded(CustomTopDownMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.16-12.23.12:237][328]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.16-12.23.12:237][328]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 1, IsCooking = 0
+[2026.12.16-12.23.12:237][328]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.16-12.23.12:238][328]LogWorldPartition: Display: GenerateStreaming for 'CustomTopDownMap' started...
+[2026.12.16-12.23.12:240][328]LogStreaming: Display: FGlobalImportStore:AddPackageRef: Dropping stale reference to package /Game/Activity3/Maps/CustomTopDownMap (0x907CDDC3458A2FD3) that has been renamed to /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap (0xF281FD3E4BF0EE19)
+[2026.12.16-12.23.12:245][328]LogWorldPartition: Display: GenerateStreaming for 'CustomTopDownMap' took 6.886 ms (total: 274.962 ms)
+[2026.12.16-12.23.12:246][328]LogWorldPartition: Display: WorldPartition initialize took 8.551 ms (total: 734.352 ms)
+[2026.12.16-12.23.12:246][328]LogPlayLevel: PIE: World Init took: (0.009847s)
+[2026.12.16-12.23.12:246][328]LogLoad: Game class is 'BP_TopDownGameMode_C'
+[2026.12.16-12.23.12:248][328]LogWorld: Bringing World /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap up for play (max tick rate 60) at 2026.12.16-13.23.12
+[2026.12.16-12.23.12:248][328]LogWorld: Bringing up level for play took: 0.001465
+[2026.12.16-12.23.12:254][328]LogLoad: Took 0.093311 seconds to LoadMap(/Game/Activity3/Maps/CustomTopDownMap)
+[2026.12.16-12.23.12:254][328]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.15:040][493]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-12.23.15:040][493]LogWorld: BeginTearingDown for /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap
+[2026.12.16-12.23.15:040][493]LogSlate: Window 'Activity3_DVJ2 Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.16-12.23.15:049][493]LogWorld: UWorld::CleanupWorld for CustomTopDownMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-12.23.15:050][493]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.23.15:050][493]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap
+[2026.12.16-12.23.15:054][493]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.16-12.23.15:059][493]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.23.15:077][493]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 38
+[2026.12.16-12.23.15:077][493]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=38
+[2026.12.16-12.23.15:079][493]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=38
+[2026.12.16-12.23.15:088][493]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2026.12.16-12.23.15:119][494]LogPlayLevel: Display: Destroying online subsystem :Context_81
+[2026.12.16-12.23.16:755][592]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.23.16:829][592]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Blueprints/BP_MainMenu] ([2] browsable assets)...
+[2026.12.16-12.23.16:829][592]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Blueprints/BP_MainMenu]
+[2026.12.16-12.23.16:833][592]LogSavePackage: Moving output files for package: /Game/Activity3/Blueprints/BP_MainMenu
+[2026.12.16-12.23.16:834][592]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/BP_MainMenu5B9C48FE4AA05AC6CB32D4BD6617567E.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Blueprints/BP_MainMenu.uasset'
+[2026.12.16-12.23.16:844][592]LogFileHelpers: InternalPromptForCheckoutAndSave took 88.893 ms (total: 6.96 sec)
+[2026.12.16-12.23.16:911][592]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-12.23.16:911][592]LogContentValidation: Enabled validators:
+[2026.12.16-12.23.16:911][592]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.23.16:911][592]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.23.16:911][592]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.23.16:911][592]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.23.16:911][592]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.23.16:911][592]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.23.16:911][592]AssetCheck: /Game/Activity3/Blueprints/BP_MainMenu Validating asset
+[2026.12.16-12.23.18:486][686]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.23.18:561][686]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Blueprints/BP_MainMenu] ([2] browsable assets)...
+[2026.12.16-12.23.18:561][686]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Blueprints/BP_MainMenu]
+[2026.12.16-12.23.18:565][686]LogSavePackage: Moving output files for package: /Game/Activity3/Blueprints/BP_MainMenu
+[2026.12.16-12.23.18:566][686]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/BP_MainMenu519269A94EBB7C4DC91FD1B190AC1DFA.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Blueprints/BP_MainMenu.uasset'
+[2026.12.16-12.23.18:575][686]LogFileHelpers: InternalPromptForCheckoutAndSave took 89.348 ms (total: 7.05 sec)
+[2026.12.16-12.23.18:643][686]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-12.23.18:643][686]LogContentValidation: Enabled validators:
+[2026.12.16-12.23.18:643][686]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.23.18:643][686]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.23.18:643][686]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.23.18:643][686]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.23.18:643][686]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.23.18:643][686]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.23.18:643][686]AssetCheck: /Game/Activity3/Blueprints/BP_MainMenu Validating asset
+[2026.12.16-12.23.21:578][862]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.16-12.23.21:587][862]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.16-12.23.21:589][862]LogPlayLevel: Creating play world package: /Game/Activity3/Maps/UEDPIE_0_MainMenu
+[2026.12.16-12.23.21:590][862]LogPlayLevel: PIE: StaticDuplicateObject took: (0.000764s)
+[2026.12.16-12.23.21:590][862]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Activity3/Maps/MainMenu.MainMenu to /Game/Activity3/Maps/UEDPIE_0_MainMenu.MainMenu (0.000799s)
+[2026.12.16-12.23.21:604][862]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2026.12.16-12.23.21:606][862]LogChaosDD: Creating Chaos Debug Draw Scene for world MainMenu
+[2026.12.16-12.23.21:607][862]LogPlayLevel: PIE: World Init took: (0.001342s)
+[2026.12.16-12.23.21:608][862]LogAudio: Display: Creating Audio Device:                 Id: 39, Scope: Unique, Realtime: True
+[2026.12.16-12.23.21:608][862]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.16-12.23.21:608][862]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.16-12.23.21:608][862]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.16-12.23.21:608][862]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.16-12.23.21:608][862]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.16-12.23.21:608][862]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.16-12.23.21:608][862]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.16-12.23.21:608][862]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.16-12.23.21:608][862]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.16-12.23.21:609][862]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.16-12.23.21:609][862]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.16-12.23.21:610][862]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.16-12.23.21:644][862]LogAudioMixer: Display: Using Audio Hardware Device Auriculares (USB PnP Audio Device)
+[2026.12.16-12.23.21:645][862]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.16-12.23.21:645][862]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.16-12.23.21:645][862]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.16-12.23.21:645][862]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=39
+[2026.12.16-12.23.21:646][862]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=39
+[2026.12.16-12.23.21:648][862]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=39
+[2026.12.16-12.23.21:648][862]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=39
+[2026.12.16-12.23.21:648][862]LogInit: FAudioDevice initialized with ID 39.
+[2026.12.16-12.23.21:648][862]LogAudio: Display: Audio Device (ID: 39) registered with world 'MainMenu'.
+[2026.12.16-12.23.21:648][862]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 39
+[2026.12.16-12.23.21:700][862]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-12.23.21:700][862]LogLoad: Game class is 'GameMode'
+[2026.12.16-12.23.21:701][862]LogWorld: Bringing World /Game/Activity3/Maps/UEDPIE_0_MainMenu.MainMenu up for play (max tick rate 60) at 2026.12.16-13.23.21
+[2026.12.16-12.23.21:701][862]LogWorld: Bringing up level for play took: 0.000764
+[2026.12.16-12.23.21:704][862]LogOnline: OSS: Created online subsystem instance for: :Context_82
+[2026.12.16-12.23.21:704][862]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.16-12.23.21:704][862]LogGameMode: Display: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.16-12.23.21:704][862]LogGameState: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.16-12.23.21:704][862]LogGameMode: Display: Match State Changed from WaitingToStart to InProgress
+[2026.12.16-12.23.21:705][862]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.16-12.23.21:705][862]LogGameState: Match State Changed from WaitingToStart to InProgress
+[2026.12.16-12.23.21:707][862]PIE: Server logged in
+[2026.12.16-12.23.21:708][862]PIE: Play in editor total start time 0,122 seconds.
+[2026.12.16-12.23.22:710][913]LogGameMode: Display: Match State Changed from InProgress to LeavingMap
+[2026.12.16-12.23.22:710][913]LogGameState: Match State Changed from InProgress to LeavingMap
+[2026.12.16-12.23.22:710][913]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/Activity3/Maps/CustomTopDownMap"
+[2026.12.16-12.23.22:710][913]LogNet: Browse: /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.22:710][913]LogLoad: LoadMap: /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.22:710][913]LogWorld: BeginTearingDown for /Game/Activity3/Maps/UEDPIE_0_MainMenu
+[2026.12.16-12.23.22:711][913]LogWorld: UWorld::CleanupWorld for MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-12.23.22:711][913]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.23.22:725][913]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.16-12.23.22:727][913]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2026.12.16-12.23.22:729][913]LogStreaming: Display: FlushAsyncLoading(1102): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-12.23.22:734][913]LogAudio: Display: Audio Device (ID: 39) registered with world 'CustomTopDownMap'.
+[2026.12.16-12.23.22:734][913]LogChaosDD: Creating Chaos Debug Draw Scene for world CustomTopDownMap
+[2026.12.16-12.23.22:736][913]LogWorldPartition: ULevel::OnLevelLoaded(CustomTopDownMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.16-12.23.22:736][913]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.16-12.23.22:736][913]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 1, IsCooking = 0
+[2026.12.16-12.23.22:736][913]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.16-12.23.22:737][913]LogWorldPartition: Display: GenerateStreaming for 'CustomTopDownMap' started...
+[2026.12.16-12.23.22:739][913]LogStreaming: Display: FGlobalImportStore:AddPackageRef: Dropping stale reference to package /Game/Activity3/Maps/CustomTopDownMap (0x907CDDC3458A2FD3) that has been renamed to /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap (0xF281FD3E4BF0EE19)
+[2026.12.16-12.23.22:745][913]LogWorldPartition: Display: GenerateStreaming for 'CustomTopDownMap' took 7.792 ms (total: 282.755 ms)
+[2026.12.16-12.23.22:746][913]LogWorldPartition: Display: WorldPartition initialize took 9.947 ms (total: 744.299 ms)
+[2026.12.16-12.23.22:746][913]LogPlayLevel: PIE: World Init took: (0.011529s)
+[2026.12.16-12.23.22:746][913]LogLoad: Game class is 'BP_TopDownGameMode_C'
+[2026.12.16-12.23.22:748][913]LogWorld: Bringing World /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap up for play (max tick rate 60) at 2026.12.16-13.23.22
+[2026.12.16-12.23.22:748][913]LogWorld: Bringing up level for play took: 0.001788
+[2026.12.16-12.23.22:755][913]LogLoad: Took 0.045243 seconds to LoadMap(/Game/Activity3/Maps/CustomTopDownMap)
+[2026.12.16-12.23.22:755][913]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.34:053][591]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/Activity3/Maps/CustomTopDownMap"
+[2026.12.16-12.23.34:053][591]LogNet: Browse: /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.34:053][591]LogLoad: LoadMap: /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.34:053][591]LogWorld: BeginTearingDown for /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap
+[2026.12.16-12.23.34:054][591]LogWorld: UWorld::CleanupWorld for CustomTopDownMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-12.23.34:055][591]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.23.34:055][591]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap
+[2026.12.16-12.23.34:105][591]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.16-12.23.34:108][591]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2026.12.16-12.23.34:111][591]LogStreaming: Display: FlushAsyncLoading(1125): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-12.23.34:116][591]LogAudio: Display: Audio Device (ID: 39) registered with world 'CustomTopDownMap'.
+[2026.12.16-12.23.34:116][591]LogChaosDD: Creating Chaos Debug Draw Scene for world CustomTopDownMap
+[2026.12.16-12.23.34:117][591]LogWorldPartition: ULevel::OnLevelLoaded(CustomTopDownMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.16-12.23.34:117][591]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.16-12.23.34:117][591]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 1, IsCooking = 0
+[2026.12.16-12.23.34:117][591]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.16-12.23.34:123][591]LogWorldPartition: Display: GenerateStreaming for 'CustomTopDownMap' started...
+[2026.12.16-12.23.34:125][591]LogStreaming: Display: FGlobalImportStore:AddPackageRef: Dropping stale reference to package /Game/Activity3/Maps/CustomTopDownMap (0x907CDDC3458A2FD3) that has been renamed to /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap (0xF281FD3E4BF0EE19)
+[2026.12.16-12.23.34:130][591]LogWorldPartition: Display: GenerateStreaming for 'CustomTopDownMap' took 6.993 ms (total: 289.748 ms)
+[2026.12.16-12.23.34:131][591]LogWorldPartition: Display: WorldPartition initialize took 14.226 ms (total: 758.526 ms)
+[2026.12.16-12.23.34:131][591]LogPlayLevel: PIE: World Init took: (0.015503s)
+[2026.12.16-12.23.34:131][591]LogLoad: Game class is 'BP_TopDownGameMode_C'
+[2026.12.16-12.23.34:133][591]LogWorld: Bringing World /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap up for play (max tick rate 60) at 2026.12.16-13.23.34
+[2026.12.16-12.23.34:133][591]LogWorld: Bringing up level for play took: 0.001539
+[2026.12.16-12.23.34:139][591]LogLoad: Took 0.085796 seconds to LoadMap(/Game/Activity3/Maps/CustomTopDownMap)
+[2026.12.16-12.23.34:139][591]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/Activity3/Maps/CustomTopDownMap
+[2026.12.16-12.23.34:960][638]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-12.23.34:960][638]LogWorld: BeginTearingDown for /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap
+[2026.12.16-12.23.34:961][638]LogSlate: Window 'Activity3_DVJ2 Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.16-12.23.34:966][638]LogWorld: UWorld::CleanupWorld for CustomTopDownMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-12.23.34:966][638]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.23.34:966][638]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Activity3/Maps/UEDPIE_0_CustomTopDownMap.CustomTopDownMap
+[2026.12.16-12.23.34:970][638]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.16-12.23.34:976][638]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-12.23.34:994][638]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 39
+[2026.12.16-12.23.34:994][638]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=39
+[2026.12.16-12.23.34:996][638]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=39
+[2026.12.16-12.23.35:008][638]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2026.12.16-12.23.35:041][639]LogPlayLevel: Display: Destroying online subsystem :Context_82
+[2026.12.16-12.23.36:164][706]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.23.36:231][706]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Blueprints/BP_MainMenu] ([2] browsable assets)...
+[2026.12.16-12.23.36:231][706]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Blueprints/BP_MainMenu]
+[2026.12.16-12.23.36:235][706]LogSavePackage: Moving output files for package: /Game/Activity3/Blueprints/BP_MainMenu
+[2026.12.16-12.23.36:236][706]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/BP_MainMenu9D803891408978B8022C948D533E0837.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Blueprints/BP_MainMenu.uasset'
+[2026.12.16-12.23.36:245][706]LogFileHelpers: InternalPromptForCheckoutAndSave took 80.750 ms (total: 7.13 sec)
+[2026.12.16-12.23.36:298][706]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-12.23.36:298][706]LogContentValidation: Enabled validators:
+[2026.12.16-12.23.36:298][706]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.23.36:298][706]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.23.36:298][706]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.23.36:298][706]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.23.36:298][706]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.23.36:298][706]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.23.36:298][706]AssetCheck: /Game/Activity3/Blueprints/BP_MainMenu Validating asset
