@@ -6432,3 +6432,42 @@ Otherwise assets can be missing from cooked builds. Continue with rename?
 [2026.12.16-12.23.36:298][706]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.12.16-12.23.36:298][706]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.16-12.23.36:298][706]AssetCheck: /Game/Activity3/Blueprints/BP_MainMenu Validating asset
+[2026.12.16-12.23.52:662][850]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.12.16-12.23.56:161][850]LogSlate: Window 'Save Content' being destroyed
+[2026.12.16-12.23.58:416][973]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2026.12.16-12.23.59:392][973]LogSlate: Window 'Save Content' being destroyed
+[2026.12.16-12.23.59:401][973]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-12.23.59:461][973]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Audio/SFX/DamagePlayer] ([1] browsable assets)...
+[2026.12.16-12.23.59:461][973]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/DamagePlayer]
+[2026.12.16-12.23.59:463][973]LogSavePackage: Moving output files for package: /Game/Activity3/Audio/SFX/DamagePlayer
+[2026.12.16-12.23.59:464][973]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/DamagePlayerDC1B7A4F4B9B1469461C33A6AA4346B0.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Audio/SFX/DamagePlayer.uasset'
+[2026.12.16-12.23.59:467][973]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Audio/SFX/Disparos] ([1] browsable assets)...
+[2026.12.16-12.23.59:467][973]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/Disparos]
+[2026.12.16-12.23.59:469][973]LogSavePackage: Moving output files for package: /Game/Activity3/Audio/SFX/Disparos
+[2026.12.16-12.23.59:469][973]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/DisparosC69303B749472EE016051DB0403171B0.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Audio/SFX/Disparos.uasset'
+[2026.12.16-12.23.59:472][973]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Audio/SFX/GameOver] ([1] browsable assets)...
+[2026.12.16-12.23.59:472][973]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/GameOver]
+[2026.12.16-12.23.59:475][973]LogSavePackage: Moving output files for package: /Game/Activity3/Audio/SFX/GameOver
+[2026.12.16-12.23.59:476][973]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/GameOver53B2A9494EDABF0AD2812EB6C36864CE.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Audio/SFX/GameOver.uasset'
+[2026.12.16-12.23.59:479][973]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Audio/SFX/LevelUp] ([1] browsable assets)...
+[2026.12.16-12.23.59:479][973]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/LevelUp]
+[2026.12.16-12.23.59:481][973]LogSavePackage: Moving output files for package: /Game/Activity3/Audio/SFX/LevelUp
+[2026.12.16-12.23.59:481][973]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/LevelUp33CC587249DBB494B8F966B465D8F7C2.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Audio/SFX/LevelUp.uasset'
+[2026.12.16-12.23.59:482][973]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Activity3/Audio/SFX/Win] ([1] browsable assets)...
+[2026.12.16-12.23.59:482][973]OBJ SavePackage: Finished generating thumbnails for package [/Game/Activity3/Audio/SFX/Win]
+[2026.12.16-12.23.59:489][973]LogSavePackage: Moving output files for package: /Game/Activity3/Audio/SFX/Win
+[2026.12.16-12.23.59:489][973]LogSavePackage: Moving '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Saved/WinE169C8CD4C42134A0F5985909B885168.tmp' to '../../../../../../Users/peque/OneDrive/Escritorio/Master/DesarrolloVj2/Actividad3/Activity3_DVJ2/Activity3_DVJ2/Content/Activity3/Audio/SFX/Win.uasset'
+[2026.12.16-12.23.59:500][973]LogFileHelpers: InternalPromptForCheckoutAndSave took 98.961 ms (total: 7.23 sec)
+[2026.12.16-12.23.59:564][973]LogContentValidation: Display: Starting to validate 5 assets
+[2026.12.16-12.23.59:564][973]LogContentValidation: Enabled validators:
+[2026.12.16-12.23.59:564][973]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-12.23.59:565][973]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-12.23.59:565][973]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-12.23.59:565][973]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-12.23.59:565][973]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-12.23.59:565][973]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-12.23.59:565][973]AssetCheck: /Game/Activity3/Audio/SFX/DamagePlayer Validating asset
+[2026.12.16-12.23.59:565][973]AssetCheck: /Game/Activity3/Audio/SFX/Disparos Validating asset
+[2026.12.16-12.23.59:565][973]AssetCheck: /Game/Activity3/Audio/SFX/GameOver Validating asset
+[2026.12.16-12.23.59:565][973]AssetCheck: /Game/Activity3/Audio/SFX/LevelUp Validating asset
+[2026.12.16-12.23.59:565][973]AssetCheck: /Game/Activity3/Audio/SFX/Win Validating asset
